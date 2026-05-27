@@ -1,0 +1,9 @@
+es importante usar herramientas como Git porque 
+ayudan a guardar todos los cambios que se hacen
+ en un proyecto. Así, si algo sale mal, se puede volver a una
+ versión anterior sin perder todo el trabajo. También sirve para 
+saber quién hizo cada cambio y cuándo lo hizo. En proyectos donde trabajan varias 
+personas, Git ayuda a organizar mejor el trabajo y evitar problemas entre archivos.
+Además, permite probar cosas nuevas sin dañar el proyecto principal. 
+Otra ventaja es que todo queda más ordenado y seguro. Por eso, Git se ha vuelto 
+una herramienta muy útil e importante para cualquier desarrollador de software. 
